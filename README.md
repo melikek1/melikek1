@@ -16,7 +16,7 @@ and the development of secure and reliable engineering systems.
 
 ## Technical Skills
 
-- **Programming:** C, Python, SQL
+- **Programming:** C, C++, Python, SQL
 - **Development:** Flask, PySide6, Flutter
 - **Databases:** MySQL
 - **Tools:** Git, GitHub, Linux
